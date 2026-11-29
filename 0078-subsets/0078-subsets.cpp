@@ -1,21 +1,20 @@
 class Solution {
-public:
-
-    void helper(int i, int n, vector<int>&arr, vector<int>&t, vector<vector<int>>&r){
+private:
+    void helper(int i, int n, vector<vector<int>>&res, vector<int>&t, vector<int>&arr){
         if(i==n){
-            r.push_back(t);
+            res.push_back(t);
             return;
         }
         t.push_back(arr[i]);
-        helper(i+1,n,arr,t,r);
+        helper(i+1,n,res,t,arr);
         t.pop_back();
-        helper(i+1,n,arr,t,r);
+        helper(i+1,n,res,t,arr);
     }
-
-    vector<vector<int>> subsets(vector<int>& nums) {
+public:
+    vector<vector<int>> subsets(vector<int>& arr) {
+        vector<vector<int>>res;
         vector<int>t;
-        vector<vector<int>>r;
-        helper(0,nums.size(),nums,t,r);
-        return r;
-    }   
+        helper(0,arr.size(),res,t,arr);
+        return res;
+    }
 };
