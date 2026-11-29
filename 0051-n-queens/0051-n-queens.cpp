@@ -1,14 +1,14 @@
 class Solution {
 private:
-    void helper(int col, int n, vector<vector<string>>&res, vector<string>&board){
-        if(n==col){
+    void helper(int row, int n, vector<vector<string>>&res, vector<string>&board){
+        if(n==row){
             res.push_back(board);
             return;
         }
-        for(int row=0;row<n;row++){
+        for(int col=0;col<n;col++){
             if(isSafe(row,col,board,n)){
                 board[row][col]='Q';
-                helper(col+1,n,res,board);
+                helper(row+1,n,res,board);
                 board[row][col]='.';
             }
         }
@@ -23,15 +23,15 @@ private:
         }
         row=tr;
         col=tc;
-        while(col>=0){
+        while(row>=0){
             if(board[row][col]=='Q')    return false;
-            col--;
+            row--;
         }
-        col=tc;
-        while(row<n&&col>=0){
+        row=tc=tr;
+        while(row>=0&&col<n){
             if(board[row][col]=='Q')    return false;
-            row++;
-            col--;
+            row--;
+            col++;
         }
         return true;
     }
