@@ -1,20 +1,22 @@
 class Solution {
-public:
-    void helper(int i,int n, int t, vector<int>&arr, vector<vector<int>>&res, vector<int>&temp){
-        if(t==0){
-            res.push_back(temp);
+private:
+    void helper(int i, int n, int s, int target, vector<int>&t, vector<vector<int>>&res, vector<int>&arr){
+        if(i==n||s>target)    return;
+        if(s==target){
+            res.push_back(t);
             return;
         }
-        if(t<0||i==n) return;
-        temp.push_back(arr[i]);
-        helper(i,n,t-arr[i],arr,res,temp);
-        temp.pop_back();
-        helper(i+1,n,t,arr,res,temp);
+        t.push_back(arr[i]);
+        helper(i,n,s+arr[i],target,t,res,arr);
+        t.pop_back();
+        helper(i+1,n,s,target,t,res,arr);
     }
+
+public:
     vector<vector<int>> combinationSum(vector<int>& candidates, int target) {
         vector<vector<int>>res;
-        vector<int>temp;
-        helper(0,candidates.size(),target,candidates,res,temp);
+        vector<int>t;
+        helper(0,candidates.size(),0,target,t,res,candidates);
         return res;
     }
 };
