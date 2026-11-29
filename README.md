@@ -130,6 +130,7 @@
 | [0035-search-insert-position](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0040-combination-sum-ii) |
+| [0051-n-queens](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0051-n-queens) |
 | [0056-merge-intervals](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0056-merge-intervals) |
 | [0078-subsets](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0084-largest-rectangle-in-histogram) |
@@ -332,6 +333,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0039-combination-sum](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0040-combination-sum-ii) |
+| [0051-n-queens](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0090-subsets-ii) |
 | [0113-path-sum-ii](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0113-path-sum-ii) |
@@ -352,4 +354,8 @@
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
