@@ -1,22 +1,22 @@
 class Solution {
-public:
-
-    void helper(int i, int t, int k, int n, vector<vector<int>>&res, vector<int>&temp){
-        if(i==k||t>9){
-            if(n==0&&i==k)    res.push_back(temp);
+private:
+    void helper(int i, int c, int k, int s, vector<int>&t, vector<vector<int>>&res){
+        if(c==k){
+            if(s==0)    res.push_back(t);
             return;
         }
-        temp.push_back(t);
-        helper(i+1,t+1,k,n-t,res,temp);
-        temp.pop_back();
-        helper(i,t+1,k,n,res,temp);
+        if(i>9) return;
+        t.push_back(i);
+        helper(i+1,c+1,k,s-i,t,res);
+        t.pop_back();
+        helper(i+1,c,k,s,t,res);
     }
 
+public:
     vector<vector<int>> combinationSum3(int k, int n) {
         vector<vector<int>>res;
-        if(k*(k+1)/2>n) return res;
         vector<int>t;
-        helper(0,1,k,n,res,t);
-        return res;        
+        helper(1,0,k,n,t,res);
+        return res;
     }
 };
