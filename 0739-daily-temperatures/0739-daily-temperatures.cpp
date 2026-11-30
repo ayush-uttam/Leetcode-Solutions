@@ -1,11 +1,11 @@
 class Solution {
 public:
     vector<int> dailyTemperatures(vector<int>& arr) {
-        stack<int>st;
         int n=arr.size();
-        vector<int>res(n,0);
+        stack<int>st;
+        vector<int>res(n);
         for(int i=n-1;i>=0;i--){
-            while(!st.empty()&&arr[i]>=arr[st.top()]) st.pop();
+            while(!st.empty()&&arr[st.top()]<=arr[i]) st.pop();
             res[i]=st.empty()?0:st.top()-i;
             st.push(i);
         }
