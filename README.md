@@ -31,6 +31,7 @@
 | [0013-roman-to-integer](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0020-valid-parentheses) |
+| [0079-word-search](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0079-word-search) |
 | [0389-find-the-difference](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0389-find-the-difference) |
 | [0409-longest-palindrome](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0409-longest-palindrome) |
 | [0451-sort-characters-by-frequency](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0451-sort-characters-by-frequency) |
@@ -133,6 +134,7 @@
 | [0051-n-queens](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0051-n-queens) |
 | [0056-merge-intervals](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0056-merge-intervals) |
 | [0078-subsets](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0090-subsets-ii](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0090-subsets-ii) |
 | [0134-gas-station](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0134-gas-station) |
@@ -294,6 +296,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0079-word-search) |
 | [0101-symmetric-tree](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0110-balanced-binary-tree) |
@@ -335,6 +338,7 @@
 | [0040-combination-sum-ii](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0040-combination-sum-ii) |
 | [0051-n-queens](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0090-subsets-ii) |
 | [0113-path-sum-ii](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0113-path-sum-ii) |
 | [0216-combination-sum-iii](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0216-combination-sum-iii) |
@@ -358,4 +362,8 @@
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0051-n-queens) |
+## Matrix
+|  |
+| ------- |
+| [0079-word-search](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
