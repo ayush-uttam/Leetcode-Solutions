@@ -33,6 +33,7 @@
 | [0020-valid-parentheses](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0020-valid-parentheses) |
 | [0079-word-search](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0079-word-search) |
 | [0389-find-the-difference](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0389-find-the-difference) |
+| [0402-remove-k-digits](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0402-remove-k-digits) |
 | [0409-longest-palindrome](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0409-longest-palindrome) |
 | [0451-sort-characters-by-frequency](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0844-backspace-string-compare](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0844-backspace-string-compare) |
@@ -165,6 +166,7 @@
 | ------- |
 | [0134-gas-station](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0134-gas-station) |
 | [0135-candy](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0135-candy) |
+| [0402-remove-k-digits](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0402-remove-k-digits) |
 | [0409-longest-palindrome](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0409-longest-palindrome) |
 | [0455-assign-cookies](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0455-assign-cookies) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -179,6 +181,7 @@
 | [0020-valid-parentheses](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0020-valid-parentheses) |
 | [0084-largest-rectangle-in-histogram](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0155-min-stack](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0155-min-stack) |
+| [0402-remove-k-digits](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0402-remove-k-digits) |
 | [0445-add-two-numbers-ii](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0445-add-two-numbers-ii) |
 | [0739-daily-temperatures](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0844-backspace-string-compare) |
@@ -271,6 +274,7 @@
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0084-largest-rectangle-in-histogram) |
+| [0402-remove-k-digits](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0402-remove-k-digits) |
 | [0739-daily-temperatures](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0739-daily-temperatures) |
 | [2104-sum-of-subarray-ranges](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
 ## Design
