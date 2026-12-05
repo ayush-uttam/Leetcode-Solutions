@@ -47,6 +47,7 @@
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3146-permutation-difference-between-two-strings](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/3146-permutation-difference-between-two-strings) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [4006-count-valid-prefixes](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/4006-count-valid-prefixes) |
 ## Counting
 |  |
@@ -190,6 +191,7 @@
 | [1544-make-the-string-great](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/1544-make-the-string-great) |
 | [2104-sum-of-subarray-ranges](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [2390-removing-stars-from-a-string](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/2390-removing-stars-from-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Simulation
 |  |
 | ------- |
@@ -198,6 +200,7 @@
 | [2181-merge-nodes-in-between-zeros](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/2181-merge-nodes-in-between-zeros) |
 | [2390-removing-stars-from-a-string](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/2390-removing-stars-from-a-string) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Math
 |  |
