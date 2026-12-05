@@ -1,6 +1,6 @@
 class Solution {
 public:
-    string resultingString(string s) {
+    string resultingString(string &s) {
         string res="";
         stack<char>st;
         for(int i=0;i<s.size();i++){
