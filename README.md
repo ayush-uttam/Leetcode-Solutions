@@ -209,6 +209,7 @@
 | [0013-roman-to-integer](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0060-permutation-sequence) |
+| [0070-climbing-stairs](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0070-climbing-stairs) |
 | [0445-add-two-numbers-ii](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0445-add-two-numbers-ii) |
 | [0633-sum-of-square-numbers](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0633-sum-of-square-numbers) |
 | [0877-stone-game](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0877-stone-game) |
@@ -257,6 +258,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0070-climbing-stairs) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0877-stone-game](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0877-stone-game) |
 ## Game Theory
@@ -373,4 +375,8 @@
 |  |
 | ------- |
 | [0079-word-search](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0079-word-search) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
