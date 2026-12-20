@@ -142,6 +142,7 @@
 | [0134-gas-station](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0134-gas-station) |
 | [0135-candy](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0135-candy) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0198-house-robber](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0198-house-robber) |
 | [0216-combination-sum-iii](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0216-combination-sum-iii) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0455-assign-cookies](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0455-assign-cookies) |
@@ -260,6 +261,7 @@
 | ------- |
 | [0070-climbing-stairs](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0070-climbing-stairs) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0198-house-robber](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0198-house-robber) |
 | [0877-stone-game](https://github.com/ayush-uttam/Leetcode-Solutions/tree/master/0877-stone-game) |
 ## Game Theory
 |  |
